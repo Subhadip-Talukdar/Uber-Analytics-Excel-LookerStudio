@@ -136,4 +136,4 @@ Total fare amount: **798,810.27**
 ## Author
 **Subhadip Talukdar**
 
-**Excel | SQL | Python | Pandas | NumPy | Matplotlib | Data Visualization | Dashboard Development | Data Analysis**
+**Excel | SQL | Python | Pandas | NumPy | Matplotlib | Data Visualization | Dashboard Development | Data Analysis** 
