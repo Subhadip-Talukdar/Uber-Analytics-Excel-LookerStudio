@@ -19,6 +19,28 @@ The goal was not simply to create charts, but to understand the data from a busi
 ## Project Goal
 **Raw Data → Cleaning → Analysis → Visualization → Business Insights**
 
+## Repository Structure
+
+```text
+Uber-Data-Analytics-Dashboard/
+│
+├── 📁 Data/
+│   └── Uber Dataset.xlsx
+│
+├── 📁 Dashboard/
+│   └── Uber_Dashboard.pdf
+│
+└── 📄 README.md
+```
+
+### Folder Description
+
+| Folder/File | Description |
+|---|---|
+| `data/` | Contains the original Uber trip dataset used for analysis |
+| `dashboard/` | Contains the final Executive Dashboard in PDF format |
+| `README.md` | Complete project documentation and analysis |
+
 ## Dataset Overview
 The dataset contains **50,000 trip records** with fields covering:
 - Trip ID
@@ -70,28 +92,6 @@ The Executive Dashboard contains:
 | Average Fare | 15.98 |
 | Total Fare Amount | 798,810.27 |
 
-## 📂 Repository Structure
-
-```text
-Uber-Data-Analytics-Dashboard/
-│
-├── 📁 data/
-│   └── Uber Dataset.xlsx
-│
-├── 📁 dashboard/
-│   └── Uber_Dashboard.pdf
-│
-└── 📄 README.md
-```
-
-### Folder Description
-
-| Folder/File | Description |
-|---|---|
-| `data/` | Contains the original Uber trip dataset used for analysis |
-| `dashboard/` | Contains the final Executive Dashboard in PDF format |
-| `README.md` | Complete project documentation and analysis |
-
 ## City-Wise Trip Analysis
 The dashboard compares:
 - New York
@@ -132,13 +132,6 @@ Total fare amount: **798,810.27**
 3. Card, Cash, UPI, and Wallet are approximately balanced.
 4. Most fares are concentrated in the lower-to-middle range.
 5. Cancellations and no-shows represent an important operational opportunity, accounting for approximately **14.9%** of all trips combined.
-
-## Acknowledgement
-I would like to sincerely thank **Classroom Tech** and **Satyaki Das** for their valuable guidance, support, and encouragement throughout this learning journey.
-
-Their structured approach to teaching Data Analytics, Python, Excel, SQL, and practical project development has helped me strengthen my technical skills and gain a better understanding of how data can be transformed into meaningful business insights.
-
-Thank you **Classroom Tech** and **Satyaki Das** for being an important part of my Data Analytics journey.
 
 ## Author
 **Subhadip Talukdar**
