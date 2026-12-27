@@ -29,7 +29,7 @@ Uber-Data-Analytics-Dashboard/
 │
 ├── 📁 Dashboard/
 │   └── Uber_Dashboard.pdf
-│
+│   └── Uber_Dashboard.png
 └── 📄 README.md
 ```
 
