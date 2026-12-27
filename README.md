@@ -85,12 +85,12 @@ The Executive Dashboard contains:
 | Metric | Value |
 |---|---:|
 | Trips | 50,000 |
-| Riders | 50,000 |
-| Drivers | 50,000 |
+| Riders | 38,352 |
+| Drivers | 8,963 |
 | Cities | 6 |
 | Average Distance | 7.01 KM |
 | Average Fare | 15.98 |
-| Total Fare Amount | 798,810.27 |
+| Total Fare Amount | 679,684.88 |
 
 ## City-Wise Trip Analysis
 The dashboard compares:
@@ -124,7 +124,7 @@ Payment methods are connected with trip status for deeper transaction analysis.
 The dashboard includes average fare, total fare amount, and fare distribution.
 
 Average fare: **15.98**  
-Total fare amount: **798,810.27**
+Total fare amount: **679,684.88**
 
 ## Conclusions
 1. The majority of trips are completed successfully, with an approximately **85% completion rate**.
